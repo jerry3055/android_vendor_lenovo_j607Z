@@ -3,5 +3,13 @@ service vendor-qti-media-c2-hal-1-0 /vendor/bin/hw/vendor.qti.media.c2@1.0-servi
     user mediacodec
     group mediadrm camera drmrpc system
     ioprio rt 4
+    # NOTE(los): this A13-era 32-bit HAL needs two ABI shims on A16:
+    #  - libuicompat: the pre-A14 GraphicBufferMapper lock()/unlock() overloads
+    #    that libui no longer exports, plus a GraphicBufferSource stub;
+    #  - libbase_compat: the pre-A14 android::base::WriteStringToFd(string,
+    #    borrowed_fd) overload.
+    # They are attached with DT_NEEDED to the libraries that use them
+    # (libcodec2_vndk/libcodec2_hidl), not with LD_PRELOAD: init-spawned
+    # services are AT_SECURE, so bionic strips LD_PRELOAD before the linker
+    # reads it. See device/lenovo/J607F/scripts/patch_compat_needed.sh.
     writepid /dev/cpuset/foreground/tasks
-

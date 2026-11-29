@@ -24,3 +24,8 @@ service vendor.drm-widevine-hal-1-3 /vendor/bin/hw/android.hardware.drm@1.3-serv
     group media mediadrm drmrpc system
     ioprio rt 4
     writepid /dev/cpuset/foreground/tasks
+    # NOTE(los): libwvhidl.so calls CBS_init(), which Android 16's BoringSSL no
+    # longer exports; without it the HAL never starts (see
+    # device/lenovo/J607F/drm_compat/libdrmshim.cpp). libdrmshim.so is attached
+    # to libwvhidl through DT_NEEDED, not LD_PRELOAD: init-spawned services are
+    # AT_SECURE, so bionic strips LD_PRELOAD before the linker reads it.

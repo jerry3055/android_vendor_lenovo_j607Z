@@ -5,3 +5,10 @@ service vendor.sensors-hal-2-0-multihal /vendor/bin/hw/android.hardware.sensors@
     writepid /dev/cpuset/system-background/tasks
     capabilities BLOCK_SUSPEND
     rlimit rtprio 10 10
+    # NOTE(los): this is a stock A13 build and needs the pre-A14 libbase symbol
+    # android::base::WriteStringToFd(std::string const&, borrowed_fd), which
+    # A16's libbase no longer exports. device/lenovo/J607F/libbase_compat
+    # provides it and the binary lists it in DT_NEEDED (patched by
+    # device/lenovo/J607F/scripts/patch_compat_needed.sh). An LD_PRELOAD here
+    # would not work: init-spawned services are AT_SECURE, so bionic deletes
+    # LD_PRELOAD from the environment before the linker reads it.

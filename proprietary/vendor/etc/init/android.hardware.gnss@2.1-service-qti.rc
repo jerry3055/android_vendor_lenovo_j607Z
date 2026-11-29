@@ -2,3 +2,13 @@ service gnss_service /vendor/bin/hw/android.hardware.gnss@2.1-service-qti
     class hal
     user gps
     group system gps radio vendor_qti_diag
+    # NOTE(los): lazy-start declaration.  Without it, if this service ever dies
+    # (e.g. a crash in the vendor location stack) the IGnss proxies never come
+    # back and system_server blocks in GnssNative.native_class_init_once()
+    # until Watchdog kills it - which shows up as an endless boot animation.
+    # With the interface declared, hwservicemanager can start it on demand.
+    # host_init_verifier requires the whole HIDL inheritance chain to be listed.
+    interface android.hardware.gnss@1.0::IGnss default
+    interface android.hardware.gnss@1.1::IGnss default
+    interface android.hardware.gnss@2.0::IGnss default
+    interface android.hardware.gnss@2.1::IGnss default

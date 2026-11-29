@@ -7,3 +7,10 @@ LOCAL_PATH := $(call my-dir)
 ifeq ($(TARGET_DEVICE),J607Z)
 
 endif
+
+# The J607F port builds against this blob tree too.  findleaves does not descend
+# into directories that already have an Android.mk, so the /vendor layout rules
+# kept next to the blobs have to be included explicitly.
+ifeq ($(TARGET_DEVICE),J607F)
+include $(LOCAL_PATH)/vendor_layout.mk
+endif

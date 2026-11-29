@@ -14,8 +14,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/audiosphere.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/audiosphere.xml \
-    vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/com.dolby.daxservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.dolby.daxservice.xml \
-    vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/com.motorola.dolby.dolbyui.features.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.motorola.dolby.dolbyui.features.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/com.qti.dpmframework.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.dpmframework.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.0-java.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qualcomm.qti.imscmservice-V2.0-java.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/com.qualcomm.qti.imscmservice-V2.1-java.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qualcomm.qti.imscmservice-V2.1-java.xml \
@@ -28,7 +26,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/qti_permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_permissions.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/etc/permissions/telephonyservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephonyservice.xml \
-    vendor/lenovo/J607Z/proprietary/system_ext/etc/sysconfig/hiddenapi-whitelist-com.motorola.dolby.dolbyui.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/hiddenapi-whitelist-com.motorola.dolby.dolbyui.xml \
     vendor/lenovo/J607Z/proprietary/system_ext/framework/com.qti.dpmframework.jar:$(TARGET_COPY_OUT_SYSTEM_EXT)/framework/com.qti.dpmframework.jar \
     vendor/lenovo/J607Z/proprietary/system_ext/framework/com.quicinc.cne.api-V1.1-java.jar:$(TARGET_COPY_OUT_SYSTEM_EXT)/framework/com.quicinc.cne.api-V1.1-java.jar \
     vendor/lenovo/J607Z/proprietary/system_ext/framework/com.quicinc.cne.constants-V1.0-java.jar:$(TARGET_COPY_OUT_SYSTEM_EXT)/framework/com.quicinc.cne.constants-V1.0-java.jar \
@@ -126,7 +123,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-qti:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.neuralnetworks@1.3-service-qti \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/android.hardware.sensors@2.0-service.multihal:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.sensors@2.0-service.multihal \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/vendor.display.color@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.display.color@1.0-service \
-    vendor/lenovo/J607Z/proprietary/vendor/bin/hw/vendor.dolby.hardware.dms@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.dolby.hardware.dms@1.0-service \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/vendor.qti.esepowermanager@1.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.esepowermanager@1.1-service \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/vendor.qti.hardware.alarm@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.alarm@1.0-service \
     vendor/lenovo/J607Z/proprietary/vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service \
@@ -307,7 +303,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
-    vendor/lenovo/J607Z/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@1.0-service.rc \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/vendor.qti.adsprpc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-service.rc \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/vendor.qti.cdsprpc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.cdsprpc-service.rc \
     vendor/lenovo/J607Z/proprietary/vendor/etc/init/vendor.qti.esepowermanager@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.esepowermanager@1.1-service.rc \
@@ -888,7 +883,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libssc_default_listener.so:$(TARGET_COPY_OUT_VENDOR)/lib/libssc_default_listener.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libssrec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libssrec.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libstagefright_soft_qtiflacdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefright_soft_qtiflacdec.so \
-    vendor/lenovo/J607Z/proprietary/vendor/lib/libstagefrightdolby.so:$(TARGET_COPY_OUT_VENDOR)/lib/libstagefrightdolby.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libsurround_3mic_proc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsurround_3mic_proc.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libswregistrationalgo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libswregistrationalgo.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/libswvdec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libswvdec.so \
@@ -934,7 +928,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/lib/soundfx/libqcvirt.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libqcvirt.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/soundfx/libshoebox.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libshoebox.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/soundfx/libswdap.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libswdap.so \
-    vendor/lenovo/J607Z/proprietary/vendor/lib/vendor.dolby.hardware.dms@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.dolby.hardware.dms@1.0.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/vendor.qti.data.factory@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.qti.data.factory@2.0.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/vendor.qti.data.factory@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.qti.data.factory@2.1.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib/vendor.qti.data.factory@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.qti.data.factory@2.2.so \
@@ -1258,7 +1251,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdisp-aba.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisp-aba.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdisplayqos.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplayqos.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdisplayskuutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisplayskuutils.so \
-    vendor/lenovo/J607Z/proprietary/vendor/lib64/libdlbdsservice.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdlbdsservice.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdpmqmihal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdpmqmihal.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdpps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdpps.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/libdrmfs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrmfs.so \
@@ -1442,8 +1434,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.display.color@1.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.color@1.4.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.display.color@1.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.color@1.5.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.display.postproc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.postproc@1.0.so \
-    vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.dolby.hardware.dms@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@1.0-impl.so \
-    vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.dolby.hardware.dms@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.hardware.dms@1.0.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.qti.data.factory@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.data.factory@2.0.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.qti.data.factory@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.data.factory@2.1.so \
     vendor/lenovo/J607Z/proprietary/vendor/lib64/vendor.qti.data.factory@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.data.factory@2.2.so \
@@ -1559,13 +1549,11 @@ PRODUCT_PACKAGES += \
     gpu_profiling_vulkan_layer \
     PowerOffAlarm \
     DeviceInfo \
-    MotoDolbyV3 \
     QtiTelephonyService \
     datastatusnotification \
     embms \
     imssettings \
     uceShimService \
-    daxService \
     dpmserviceapp \
     ims \
     qcrilmsgtunnel \
@@ -1598,3 +1586,100 @@ PRODUCT_PACKAGES += \
     manifest_android.hardware.drm@1.3-service.widevine \
     vendor.qti.gnss@4.0-service \
     vendor.qti.hardware.servicetracker@1.2-service
+
+# ---------------------------------------------------------------------------
+# Blobs the original import skipped.
+#
+# Everything below is a stock blob that lives in this tree; these rules used to
+# sit in device/lenovo/J607F (blob_gap.mk plus a few copies in device.mk) so a
+# J607F build would know about files owned by the J607Z blob tree.
+#
+#  * QTI camx camera provider + device impls + modules + EEPROM libs, and the
+#    legacy camera HIDL device/provider prebuilts (A16 dropped the HIDL sources
+#    but the camera provider still links them).
+#  * WLAN firmware (wlanmdsp.mbn, bdwlan.bin) and the wifi configs qcacld /
+#    cnss-daemon / wpa_supplicant parse, including the WCNSS_qcom_cfg.ini tuning
+#    this port needs.
+#  * android.system.wifi.keystore@1.0.so: soong builds the vendor variant but
+#    never product-installs it, so a copy is kept here.
+# ---------------------------------------------------------------------------
+PRODUCT_COPY_FILES += \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera/components/com.qti.node.lenovo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/components/com.qti.node.lenovo.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera/components/com.qti.node.lenovo.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera/components/com.qti.node.lenovo.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libpandora.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpandora.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libpandora.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpandora.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libyuv_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libyuv_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libyuv_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libyuv_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libexif_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libexif_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libexif_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexif_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libft2_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libft2_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libft2_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libft2_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libturbejpeg_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libturbejpeg_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libturbejpeg_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libturbejpeg_vendor.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libNvBeautyEffect_arm64-v8a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libNvBeautyEffect_arm64-v8a.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libNvLutEffect_arm64-v8a.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libNvLutEffect_arm64-v8a.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libaw_portrait_mask.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaw_portrait_mask.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libaw_portrait_mask.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaw_portrait_mask.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libmorpho_defocus_face.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmorpho_defocus_face.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libmorpho_defocus_face.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmorpho_defocus_face.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera/com.qti.eeprom.lenovo_ov13b10_ofilm_back_i.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.eeprom.lenovo_ov13b10_ofilm_back_i.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera/com.qti.eeprom.lenovo_ov13b10_qtech_back_i.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.eeprom.lenovo_ov13b10_qtech_back_i.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera/com.qti.eeprom.lenovo_ov13b10_ofilm_back_i.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera/com.qti.eeprom.lenovo_ov13b10_ofilm_back_i.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera/com.qti.eeprom.lenovo_ov13b10_qtech_back_i.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera/com.qti.eeprom.lenovo_ov13b10_qtech_back_i.so \
+    vendor/lenovo/J607Z/proprietary/vendor/bin/hw/android.hardware.camera.provider@2.4-service_64:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.camera.provider@2.4-service_64 \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/android.hardware.camera.provider@2.4-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/hw/android.hardware.camera.provider@2.4-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.camera.provider@2.4-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/init/android.hardware.camera.provider@2.4-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.camera.provider@2.4-service_64.rc \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@1.0-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.2-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.2-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.3-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.3-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.4-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.4-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.4-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.4-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.5-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.5-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.5-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.5-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@1.0-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.2-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.2-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.3-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.3-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.4-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.4-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.4-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.4-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.5-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.5-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.5-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.5-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.device@3.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.2.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.device@3.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.3.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.device@3.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.4.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.device@3.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.5.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.provider@2.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.provider@2.4.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.hardware.camera.device@3.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.camera.device@3.6.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/libyuv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libyuv.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/camera.device@3.6-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.6-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/camera.device@3.6-external-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/camera.device@3.6-external-impl.so \
+    vendor/lenovo/J607Z/proprietary/vendor/firmware/wlanmdsp.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/wlanmdsp.mbn \
+    vendor/lenovo/J607Z/proprietary/vendor/firmware/bdwlan.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bdwlan.bin \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_cfg.ini \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/fstman.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/fstman.ini \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
+    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/android.system.wifi.keystore@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.wifi.keystore@1.0.so
+
+# Shared libraries the importer skipped.  Each one is a NEEDED dependency of a
+# blob that is in the image (found by walking DT_NEEDED over every vendor ELF):
+#   libOmxCore.so                      <- libOmxVpp.so
+#   libMpeghSwEnc.so                   <- libOmxMpeghEncSw.so
+#   vendor.qti.memory.pasrmanager@1.1  <- libqti-perfd.so (32-bit)
+#   liblmutils-ns.so                   <- libmeters-ns.so
+#   libwfd*_proprietary.so             <- libOmxVideoDSMode.so (Wi-Fi Display)
+#   libNv*Effect_armeabi-v7a.so        <- 32-bit libpandora.so (camera)
+#   libwebrtc_audio_preprocessing.so   <- soundfx/libaudiopreprocessing.so
+PRODUCT_COPY_FILES += \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libOmxCore.so:$(TARGET_COPY_OUT_VENDOR)/lib/libOmxCore.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libMpeghSwEnc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libMpeghSwEnc.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/vendor.qti.memory.pasrmanager@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.qti.memory.pasrmanager@1.1.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libwfdcommonutils_proprietary.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwfdcommonutils_proprietary.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libwfdmmservice_proprietary.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwfdmmservice_proprietary.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libwfdutils_proprietary.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwfdutils_proprietary.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libNvBeautyEffect_armeabi-v7a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libNvBeautyEffect_armeabi-v7a.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libNvLutEffect_armeabi-v7a.so:$(TARGET_COPY_OUT_VENDOR)/lib/libNvLutEffect_armeabi-v7a.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib/libwebrtc_audio_preprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwebrtc_audio_preprocessing.so \
+    vendor/lenovo/J607Z/proprietary/vendor/lib64/liblmutils-ns.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblmutils-ns.so

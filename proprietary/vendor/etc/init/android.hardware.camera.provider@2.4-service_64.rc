@@ -1,0 +1,25 @@
+#! /bin/sh
+#
+#Copyright (c) 2019-2020 Qualcomm Technologies, Inc.
+#All Rights Reserved.
+#Confidential and Proprietary - Qualcomm Technologies, Inc.
+#
+
+service vendor.camera-provider-2-4 /vendor/bin/hw/android.hardware.camera.provider@2.4-service_64
+    override
+    interface android.hardware.camera.provider@2.4::ICameraProvider legacy/0
+    interface vendor.qti.hardware.camera.postproc@1.0::IPostProcService camerapostprocservice
+    class hal
+    user cameraserver
+    group audio camera input drmrpc oem_2907
+    ioprio rt 4
+    # NOTE(los): the stock camx binary (hw/camera.qcom.so) dlclose()s the same
+    # library handle twice in EEPROMData::~EEPROMData(); the Android 16 linker
+    # aborts on that ("soinfo ... is not in soinfo_list (double unload?)") so the
+    # provider crash-looped and no camera ever showed up. libdlcompat restores
+    # the old (Android 13) no-op behaviour for repeated dlclose() calls and is
+    # attached to camera.qcom.so through DT_NEEDED, not LD_PRELOAD (init-spawned
+    # services are AT_SECURE, so bionic strips LD_PRELOAD). See
+    # device/lenovo/J607F/scripts/patch_compat_needed.sh.
+    capabilities SYS_NICE
+    writepid /dev/cpuset/camera-daemon/tasks /dev/stune/foreground/tasks
