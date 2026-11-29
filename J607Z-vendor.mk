@@ -1600,6 +1600,10 @@ PRODUCT_PACKAGES += \
 #  * WLAN firmware (wlanmdsp.mbn, bdwlan.bin) and the wifi configs qcacld /
 #    cnss-daemon / wpa_supplicant parse, including the WCNSS_qcom_cfg.ini tuning
 #    this port needs.
+#    Note: /vendor/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini is NOT copied here.
+#    vendor_layout.mk creates it as a symlink to /vendor/etc/wifi/... instead, so
+#    qcacld can only ever read one config; the old second copy used to win over
+#    that link and let the two files drift apart.
 #  * android.system.wifi.keystore@1.0.so: soong builds the vendor variant but
 #    never product-installs it, so a copy is kept here.
 # ---------------------------------------------------------------------------
@@ -1656,7 +1660,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/J607Z/proprietary/vendor/firmware/wlanmdsp.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/wlanmdsp.mbn \
     vendor/lenovo/J607Z/proprietary/vendor/firmware/bdwlan.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/bdwlan.bin \
     vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_cfg.ini \
-    vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini \
     vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/fstman.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/fstman.ini \
     vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     vendor/lenovo/J607Z/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
